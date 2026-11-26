@@ -1,0 +1,58 @@
+[
+  {
+    "id": "solaris17",
+    "name": "Hyundai Solaris",
+    "year": 2017,
+    "color": "Чёрный",
+    "spec": "АКПП · 1.6 · бензин",
+    "price": 2500
+  },
+  {
+    "id": "solaris21",
+    "name": "Hyundai Solaris",
+    "year": 2021,
+    "color": "Серый",
+    "spec": "АКПП · 1.6 · бензин",
+    "price": 3500
+  },
+  {
+    "id": "kaptur",
+    "name": "Renault Kaptur",
+    "year": 2017,
+    "color": "Серый",
+    "spec": "АКПП · 2.0 · бензин · 4×4",
+    "price": 3500
+  },
+  {
+    "id": "x6",
+    "name": "BMW X6",
+    "year": 2014,
+    "color": "Чёрный",
+    "spec": "АКПП · 3.0 · 360 л.с. · кожа",
+    "price": 6000
+  },
+  {
+    "id": "x4",
+    "name": "BMW X4",
+    "year": 2019,
+    "color": "Тёмно-синий",
+    "spec": "АКПП · M-пакет",
+    "price": 9000
+  },
+  {
+    "id": "rio",
+    "name": "Kia Rio",
+    "year": 2020,
+    "color": "Тёмно-серый",
+    "spec": "АКПП · 1.6",
+    "price": 3000
+  },
+  {
+    "id": "polo",
+    "name": "Volkswagen Polo",
+    "year": 2020,
+    "color": "Белый",
+    "spec": "АКПП · 1.6",
+    "price": 3000
+  }
+]
